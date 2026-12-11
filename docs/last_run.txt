@@ -1,9 +1,8 @@
 範圍：2026-12-01 ～ 2026-12-10，共 8 個平日
 
-[  1/8] 2026-12-10 twse_quote:1089 twse_insti:1062 tpex_insti:753 tpex_quote:898 twse_sbl:無資料 tpex_sbl:無資料 
+[  1/8] 2026-12-10 twse_quote:1089 twse_insti:1062 tpex_insti:753 tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
 [  2/8] 2026-12-09 twse_quote:1091 twse_insti:1068 tpex_insti:744 tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
-[  3/8] 2026-12-08 twse_quote:1091 twse_insti:1068 tpex_insti:763     ⚠ HTTP 520，30 秒後重試…
-tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
+[  3/8] 2026-12-08 twse_quote:1091 twse_insti:1068 tpex_insti:763 tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
 [  4/8] 2026-12-07 twse_quote:1091 twse_insti:1067 tpex_insti:752 tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
 [  5/8] 2026-12-04 twse_quote:1091 twse_insti:1068 tpex_insti:768 tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
 [  6/8] 2026-12-03 twse_quote:1091 twse_insti:1073 tpex_insti:757 tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
@@ -18,8 +17,8 @@ tpex_quote:898 twse_sbl:1066 tpex_sbl:819
   ✓ twse_insti  8/8
   ✓ tpex_insti  8/8
   ✓ tpex_quote  8/8
-  ⚠ twse_sbl    7/8  缺：20261210
-  ⚠ tpex_sbl    7/8  缺：20261210
+  ✓ twse_sbl    8/8
+  ✓ tpex_sbl    8/8
   產業分類：上市 1093、上櫃 897 檔
 讀取資料…
   110 個交易日、36 個族群，計算中…
@@ -30,12 +29,12 @@ tpex_quote:898 twse_sbl:1066 tpex_sbl:819
 族群             投信5日(億)      強度    連續    擴散      外資5日  標籤
 光通訊              -2.13   -0.2%    -1   20%(2/10)    -36.49  
 HVDC            -57.27   -4.2%    -4   22%(2/9)      1.99  連賣4天
-散熱               35.83    3.5%     2   36%(4/11)    -12.10  主動佈局 投信買外資賣
+散熱               36.70    3.6%     2   36%(4/11)    -12.10  主動佈局 投信買外資賣
 通信網路             99.02    3.9%     4   27%(12/45)    -66.32  主動佈局 投信買外資賣
 金融保險             83.20    8.6%     8   42%(13/31)   -125.22  主動佈局 投信買外資賣
-半導體              65.77    0.5%     3   24%(32/131)   -795.36  主動佈局 投信買外資賣
+半導體              65.55    0.5%     3   24%(32/131)   -795.36  主動佈局 投信買外資賣
 電機機械             26.26    3.4%    -1   36%(8/22)     -5.18  主動佈局 投信買外資賣
-生技醫療              8.49    2.3%     5   24%(6/25)     10.32  主動佈局
+生技醫療             10.26    2.8%     5   24%(6/25)     10.32  主動佈局
 航運                8.30    2.5%     6   24%(4/17)    -16.06  主動佈局 投信買外資賣
 電子通路              6.66    4.3%     1   24%(5/21)     -4.26  主動佈局 投信買外資賣
 電腦及週邊設備           5.50    0.3%    -1   21%(14/68)      5.74  主動佈局
@@ -54,4 +53,4 @@ HVDC            -57.27   -4.2%    -4   22%(2/9)      1.99  連賣4天
 
 用瀏覽器打開報表，或 AirDrop 到手機看。
 
-RESULT {"ok": true, "warn": "", "new_day": true, "last_day": "20261210", "days_kept": 110, "changed": ["store/2026-07.csv", "store/2026-12.csv"], "removed": [], "picks": [{"title": "主動佈局＋投信買外資賣", "n": 7, "groups": "通信網路、金融保險、半導體、散熱、電機機械、航運、電子通路"}, {"title": "只有主動佈局", "n": 2, "groups": "生技醫療、電腦及週邊設備"}, {"title": "只有投信買外資賣", "n": 0, "groups": "無"}]}
+RESULT {"ok": true, "warn": "", "new_day": false, "last_day": "20261210", "days_kept": 110, "changed": ["store/2026-12.csv"], "removed": [], "picks": [{"title": "主動佈局＋投信買外資賣", "n": 7, "groups": "通信網路、金融保險、半導體、散熱、電機機械、航運、電子通路"}, {"title": "只有主動佈局", "n": 2, "groups": "生技醫療、電腦及週邊設備"}, {"title": "只有投信買外資賣", "n": 0, "groups": "無"}]}
