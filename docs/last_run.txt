@@ -1,16 +1,19 @@
 範圍：2026-12-07 ～ 2026-12-15，共 7 個平日
 
-[  1/7] 2026-12-15 twse_quote:1090 twse_insti:1053 tpex_insti:758 tpex_quote:898 twse_sbl:無資料 tpex_sbl:無資料 
-[  2/7] 2026-12-14 twse_quote:1090 twse_insti:1062 tpex_insti:766 tpex_quote:898 twse_sbl:1066 tpex_sbl:823 
-[  3/7] 2026-12-11 twse_quote:1089 twse_insti:1080     ⚠ ConnectionError，30 秒後重試…
-tpex_insti:776 tpex_quote:898 twse_sbl:1066     ⚠ ConnectionError，30 秒後重試…
-tpex_sbl:819 
-[  4/7] 2026-12-10 twse_quote:1089 twse_insti:1062 tpex_insti:753 tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
-[  5/7] 2026-12-09 twse_quote:1091 twse_insti:1068 tpex_insti:744     ⚠ ReadTimeout，30 秒後重試…
+[  1/7] 2026-12-15 twse_quote:1090 twse_insti:1053 tpex_insti:758 tpex_quote:898 twse_sbl:1067 tpex_sbl:823 
+[  2/7] 2026-12-14 twse_quote:1090 twse_insti:1062 tpex_insti:766     ⚠ ReadTimeout，30 秒後重試…
+    ⚠ ConnectionError，90 秒後重試…
+tpex_quote:898 twse_sbl:1066 tpex_sbl:823 
+[  3/7] 2026-12-11 twse_quote:1089 twse_insti:1080 tpex_insti:776     ⚠ ConnectionError，30 秒後重試…
 tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
-[  6/7] 2026-12-08 twse_quote:1091 twse_insti:1068     ⚠ ReadTimeout，30 秒後重試…
-tpex_insti:763 tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
-[  7/7] 2026-12-07 twse_quote:1091 twse_insti:1067 tpex_insti:752 tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
+[  4/7] 2026-12-10 twse_quote:1089 twse_insti:1062 tpex_insti:753 tpex_quote:898     ⚠ ConnectionError，30 秒後重試…
+twse_sbl:1066 tpex_sbl:819 
+[  5/7] 2026-12-09 twse_quote:1091 twse_insti:1068 tpex_insti:744     ⚠ HTTP 525，30 秒後重試…
+tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
+[  6/7] 2026-12-08 twse_quote:1091 twse_insti:1068 tpex_insti:763 tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
+[  7/7] 2026-12-07     ⚠ ConnectionError，30 秒後重試…
+    ⚠ ConnectionError，90 秒後重試…
+twse_quote:1091 twse_insti:1067 tpex_insti:752 tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
 
 ============================================================
 回補摘要
@@ -20,8 +23,8 @@ tpex_insti:763 tpex_quote:898 twse_sbl:1066 tpex_sbl:819
   ✓ twse_insti  7/7
   ✓ tpex_insti  7/7
   ✓ tpex_quote  7/7
-  ⚠ twse_sbl    6/7  缺：20261215
-  ⚠ tpex_sbl    6/7  缺：20261215
+  ✓ twse_sbl    7/7
+  ✓ tpex_sbl    7/7
   產業分類：上市 1093、上櫃 897 檔
 讀取資料…
   110 個交易日、36 個族群，計算中…
@@ -30,14 +33,14 @@ tpex_insti:763 tpex_quote:898 twse_sbl:1066 tpex_sbl:819
 族群每日指標：data/group_daily.csv
 
 族群             投信5日(億)      強度    連續    擴散      外資5日  標籤
-光通訊              -6.75   -0.8%    -2   10%(1/10)     24.27  
-HVDC            -70.00   -7.3%    -7   22%(2/9)     18.34  連賣7天
-散熱               34.77    3.1%    -1   18%(2/11)    -19.83  買超集中 投信買外資賣
-通信網路            141.63    6.2%     7   22%(10/45)    -83.34  主動佈局 投信買外資賣
-金融保險             63.11    6.5%    11   39%(12/31)   -135.81  主動佈局 投信買外資賣
-電腦及週邊設備          26.56    1.4%    -1   22%(15/68)     -6.44  主動佈局 投信買外資賣
+光通訊             -13.59   -1.6%    -2   10%(1/10)     24.27  
+HVDC            -69.90   -7.2%    -7   22%(2/9)     18.34  外資疑似回補 連賣7天
+散熱               48.11    4.3%    -1   18%(2/11)    -19.83  買超集中 投信買外資賣
+通信網路            136.85    6.0%     7   22%(10/45)    -83.34  主動佈局 投信買外資賣
+金融保險             62.91    6.5%    11   39%(12/31)   -135.81  主動佈局 投信買外資賣
+電腦及週邊設備          23.94    1.2%    -1   22%(15/68)     -6.44  主動佈局 投信買外資賣
 電子通路             13.48    9.0%     4   24%(5/21)    -18.05  主動佈局 投信買外資賣
-生技醫療             12.29    2.9%     8   28%(7/25)      1.43  主動佈局
+生技醫療             13.12    3.1%     8   28%(7/25)      1.43  主動佈局
 電機機械              7.34    1.1%    -1   32%(7/22)    -10.39  主動佈局 投信買外資賣
 其他                3.99    1.4%     1   20%(4/20)     -1.98  
 紡織纖維              3.04    3.8%     1   27%(3/11)    -10.04  
@@ -56,4 +59,4 @@ HVDC            -70.00   -7.3%    -7   22%(2/9)     18.34  連賣7天
 
 用瀏覽器打開報表，或 AirDrop 到手機看。
 
-RESULT {"ok": true, "warn": "", "new_day": true, "last_day": "20261215", "days_kept": 110, "changed": ["store/2026-07.csv", "store/2026-12.csv"], "removed": [], "picks": [{"title": "主動佈局＋投信買外資賣", "n": 5, "groups": "通信網路、金融保險、電腦及週邊設備、電子通路、電機機械"}, {"title": "只有主動佈局", "n": 1, "groups": "生技醫療"}, {"title": "只有投信買外資賣", "n": 1, "groups": "散熱"}]}
+RESULT {"ok": true, "warn": "", "new_day": false, "last_day": "20261215", "days_kept": 110, "changed": ["store/2026-12.csv"], "removed": [], "picks": [{"title": "主動佈局＋投信買外資賣", "n": 5, "groups": "通信網路、金融保險、電腦及週邊設備、電子通路、電機機械"}, {"title": "只有主動佈局", "n": 1, "groups": "生技醫療"}, {"title": "只有投信買外資賣", "n": 1, "groups": "散熱"}]}
