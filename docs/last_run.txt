@@ -1,17 +1,14 @@
 範圍：2026-12-08 ～ 2026-12-17，共 8 個平日
 
-[  1/8] 2026-12-17 twse_quote:1091 twse_insti:1066 tpex_insti:767     ⚠ ConnectionError，30 秒後重試…
-tpex_quote:897 twse_sbl:無資料 tpex_sbl:無資料 
-[  2/8] 2026-12-16 twse_quote:1090 twse_insti:1079 tpex_insti:772     ⚠ ConnectionError，30 秒後重試…
-tpex_quote:898 twse_sbl:1067 tpex_sbl:823 
-[  3/8] 2026-12-15 twse_quote:1090 twse_insti:1053     ⚠ ConnectionError，30 秒後重試…
-tpex_insti:758     ⚠ ConnectionError，30 秒後重試…
-tpex_quote:898 twse_sbl:1067 tpex_sbl:823 
-[  4/8] 2026-12-14 twse_quote:1090 twse_insti:1062 tpex_insti:766     ⚠ ReadTimeout，30 秒後重試…
-tpex_quote:898 twse_sbl:1066 tpex_sbl:823 
+[  1/8] 2026-12-17 twse_quote:1091 twse_insti:1066 tpex_insti:767 tpex_quote:897 twse_sbl:1067 tpex_sbl:823 
+[  2/8] 2026-12-16 twse_quote:1090 twse_insti:1079     ⚠ ReadTimeout，30 秒後重試…
+tpex_insti:772 tpex_quote:898 twse_sbl:1067 tpex_sbl:823 
+[  3/8] 2026-12-15 twse_quote:1090 twse_insti:1053 tpex_insti:758 tpex_quote:898 twse_sbl:1067 tpex_sbl:823 
+[  4/8] 2026-12-14 twse_quote:1090 twse_insti:1062     ⚠ ConnectionError，30 秒後重試…
+    ⚠ ConnectionError，90 秒後重試…
+tpex_insti:766 tpex_quote:898 twse_sbl:1066 tpex_sbl:823 
 [  5/8] 2026-12-11 twse_quote:1089 twse_insti:1080 tpex_insti:776 tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
-[  6/8] 2026-12-10 twse_quote:1089 twse_insti:1062     ⚠ ConnectionError，30 秒後重試…
-tpex_insti:753 tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
+[  6/8] 2026-12-10 twse_quote:1089 twse_insti:1062 tpex_insti:753 tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
 [  7/8] 2026-12-09 twse_quote:1091 twse_insti:1068 tpex_insti:744 tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
 [  8/8] 2026-12-08 twse_quote:1091 twse_insti:1068 tpex_insti:763 tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
 
@@ -23,8 +20,8 @@ tpex_insti:753 tpex_quote:898 twse_sbl:1066 tpex_sbl:819
   ✓ twse_insti  8/8
   ✓ tpex_insti  8/8
   ✓ tpex_quote  8/8
-  ⚠ twse_sbl    7/8  缺：20261217
-  ⚠ tpex_sbl    7/8  缺：20261217
+  ✓ twse_sbl    8/8
+  ✓ tpex_sbl    8/8
   產業分類：上市 1093、上櫃 897 檔
 讀取資料…
   110 個交易日、36 個族群，計算中…
@@ -34,14 +31,14 @@ tpex_insti:753 tpex_quote:898 twse_sbl:1066 tpex_sbl:819
 
 族群             投信5日(億)      強度    連續    擴散      外資5日  標籤
 光通訊             -42.48   -6.1%    -4    0%(0/10)     48.52  連賣4天
-HVDC            -55.84   -5.1%     1   11%(1/9)     68.36  
-散熱               56.77    4.1%     2   18%(2/11)    -57.98  買超集中 投信買外資賣
-電腦及週邊設備         144.49    6.2%     2   24%(16/68)    -50.21  主動佈局 投信買外資賣
+HVDC            -55.77   -5.1%     1   11%(1/9)     68.36  
+散熱               60.13    4.3%     2   18%(2/11)    -57.98  買超集中 投信買外資賣
+電腦及週邊設備         145.60    6.3%     2   24%(16/68)    -50.21  主動佈局 投信買外資賣
 電子通路             73.07   26.1%     6   29%(6/21)    -73.82  主動佈局 投信買外資賣
-通信網路             47.84    2.1%     1   16%(7/45)     23.23  買超集中
+通信網路             51.38    2.2%     1   16%(7/45)     23.23  買超集中
 建材營造             13.08   18.1%     6   20%(5/25)     -7.20  主動佈局 投信買外資賣
+生技醫療             12.81    3.0%    10   29%(7/24)     12.06  主動佈局
 金融保險             11.53    0.9%    -2   29%(9/31)   -117.07  主動佈局 投信買外資賣
-生技醫療             10.49    2.4%    10   29%(7/24)     12.06  主動佈局
 其他                7.65    2.0%     3   30%(6/20)    -17.41  主動佈局 投信買外資賣
 航運                6.92    1.4%     4   44%(7/16)    -21.81  主動佈局 投信買外資賣
 紡織纖維              3.52    3.6%     1   27%(3/11)     -3.88  
@@ -59,4 +56,4 @@ HVDC            -55.84   -5.1%     1   11%(1/9)     68.36
 
 用瀏覽器打開報表，或 AirDrop 到手機看。
 
-RESULT {"ok": true, "warn": "", "new_day": true, "last_day": "20261217", "days_kept": 110, "changed": ["store/2026-07.csv", "store/2026-12.csv"], "removed": [], "picks": [{"title": "主動佈局＋投信買外資賣", "n": 6, "groups": "電腦及週邊設備、電子通路、建材營造、金融保險、其他、航運"}, {"title": "只有主動佈局", "n": 1, "groups": "生技醫療"}, {"title": "只有投信買外資賣", "n": 1, "groups": "散熱"}]}
+RESULT {"ok": true, "warn": "", "new_day": false, "last_day": "20261217", "days_kept": 110, "changed": ["store/2026-12.csv"], "removed": [], "picks": [{"title": "主動佈局＋投信買外資賣", "n": 6, "groups": "電腦及週邊設備、電子通路、建材營造、金融保險、其他、航運"}, {"title": "只有主動佈局", "n": 1, "groups": "生技醫療"}, {"title": "只有投信買外資賣", "n": 1, "groups": "散熱"}]}
