@@ -1,28 +1,15 @@
 範圍：2026-12-09 ～ 2026-12-18，共 8 個平日
 
-[  1/8] 2026-12-18 twse_quote:1095 twse_insti:1083 tpex_insti:764 tpex_quote:900 twse_sbl:無資料 tpex_sbl:無資料 
-[  2/8] 2026-12-17 twse_quote:1091 twse_insti:1066 tpex_insti:767     ⚠ ConnectionError，30 秒後重試…
-tpex_quote:897 twse_sbl:1067 tpex_sbl:823 
-[  3/8] 2026-12-16 twse_quote:1090 twse_insti:1079 tpex_insti:772 tpex_quote:898 twse_sbl:1067 tpex_sbl:823 
-[  4/8] 2026-12-15 twse_quote:1090 twse_insti:1053     ⚠ HTTP 525，30 秒後重試…
+[  1/8] 2026-12-18 twse_quote:1095 twse_insti:1083 tpex_insti:764 tpex_quote:900 twse_sbl:1066 tpex_sbl:823 
+[  2/8] 2026-12-17 twse_quote:1091 twse_insti:1066 tpex_insti:767 tpex_quote:897 twse_sbl:1067     ⚠ HTTP 525，30 秒後重試…
     ⚠ ConnectionError，90 秒後重試…
-
-    ✗ tpex_insti 失敗：HTTP 522
-    ⚠ ConnectionError，30 秒後重試…
-tpex_quote:898 twse_sbl:1067     ⚠ ConnectionError，30 秒後重試…
-    ⚠ ReadTimeout，90 秒後重試…
 tpex_sbl:823 
-[  5/8] 2026-12-14 twse_quote:1090 twse_insti:1062     ⚠ ConnectionError，30 秒後重試…
-tpex_insti:766 tpex_quote:898 twse_sbl:1066     ⚠ ReadTimeout，30 秒後重試…
-    ⚠ ConnectionError，90 秒後重試…
-
-    ✗ tpex_sbl 失敗：ConnectionError
-
-[  6/8] 2026-12-11 twse_quote:1089 twse_insti:1080 tpex_insti:776     ⚠ ConnectionError，30 秒後重試…
-    ⚠ ConnectionError，90 秒後重試…
-tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
-[  7/8] 2026-12-10 twse_quote:1089 twse_insti:1062 tpex_insti:753 tpex_quote:898 twse_sbl:1066     ⚠ ReadTimeout，30 秒後重試…
-tpex_sbl:819 
+[  3/8] 2026-12-16 twse_quote:1090 twse_insti:1079 tpex_insti:772 tpex_quote:898 twse_sbl:1067 tpex_sbl:823 
+[  4/8] 2026-12-15 twse_quote:1090 twse_insti:1053 tpex_insti:758 tpex_quote:898 twse_sbl:1067 tpex_sbl:823 
+[  5/8] 2026-12-14 twse_quote:1090 twse_insti:1062 tpex_insti:766 tpex_quote:898 twse_sbl:1066 tpex_sbl:823 
+[  6/8] 2026-12-11 twse_quote:1089 twse_insti:1080 tpex_insti:776 tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
+[  7/8] 2026-12-10 twse_quote:1089 twse_insti:1062     ⚠ ConnectionError，30 秒後重試…
+tpex_insti:753 tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
 [  8/8] 2026-12-09 twse_quote:1091 twse_insti:1068 tpex_insti:744 tpex_quote:898 twse_sbl:1066 tpex_sbl:819 
 
 ============================================================
@@ -31,13 +18,11 @@ tpex_sbl:819
   交易日：8 天（20261209 ～ 20261218）
   ✓ twse_quote  8/8
   ✓ twse_insti  8/8
-  ⚠ tpex_insti  7/8  缺：20261215
+  ✓ tpex_insti  8/8
   ✓ tpex_quote  8/8
-  ⚠ twse_sbl    7/8  缺：20261218
-  ⚠ tpex_sbl    6/8  缺：20261214, 20261218
+  ✓ twse_sbl    8/8
+  ✓ tpex_sbl    8/8
   產業分類：上市 1093、上櫃 897 檔
-
-  有失敗紀錄，可執行：python3 tw_backfill.py --retry
 讀取資料…
   110 個交易日、36 個族群，計算中…
 
@@ -45,18 +30,18 @@ tpex_sbl:819
 族群每日指標：data/group_daily.csv
 
 族群             投信5日(億)      強度    連續    擴散      外資5日  標籤
-光通訊             -49.75   -5.5%    -5    0%(0/10)     41.32  連賣5天
+光通訊             -49.87   -5.5%    -5    0%(0/10)     41.32  連賣5天
 HVDC            -10.59   -0.9%     2   11%(1/9)     78.10  
-散熱               69.97    4.4%     3   27%(3/11)    -66.12  主動佈局 投信買外資賣
-電腦及週邊設備         342.40   11.7%     3   22%(15/68)   -192.17  主動佈局 投信買外資賣
+散熱               71.86    4.5%     3   27%(3/11)    -66.12  主動佈局 投信買外資賣
+電腦及週邊設備         344.90   11.8%     3   22%(15/68)   -192.17  主動佈局 投信買外資賣
 電子通路            119.36   31.8%     7   29%(6/21)   -105.35  主動佈局 投信買外資賣
-通信網路             49.47    1.8%     2   20%(9/45)     73.28  主動佈局
+通信網路             52.52    1.9%     2   20%(9/45)     73.28  主動佈局
 建材營造             18.31   16.7%     7   20%(5/25)    -15.95  主動佈局 投信買外資賣
-生技醫療              8.68    2.1%    -1   29%(7/24)     18.74  主動佈局
+生技醫療              9.56    2.3%    11   29%(7/24)     18.74  主動佈局
 其他                6.70    1.7%     4   25%(5/20)    -11.52  主動佈局 投信買外資賣
 紡織纖維              3.91    3.9%     2   27%(3/11)      1.35  
 油電燃氣              3.18    2.7%     2   50%(1/2)      1.64  
-汽車工業              2.81    4.5%     7   15%(2/13)      1.24  
+汽車工業              2.81    4.5%     7   15%(2/13)      1.24  外資疑似回補
 居家生活              2.22    8.9%     3   20%(1/5)     -5.44  
 
 【主動佈局＋投信買外資賣】5 個：電腦及週邊設備、電子通路、散熱、建材營造、其他
@@ -71,4 +56,4 @@ HVDC            -10.59   -0.9%     2   11%(1/9)     78.10
 
 用瀏覽器打開報表，或 AirDrop 到手機看。
 
-RESULT {"ok": true, "warn": "", "new_day": true, "last_day": "20261218", "days_kept": 110, "changed": ["store/2026-07.csv", "store/2026-12.csv"], "removed": [], "picks": [{"title": "主動佈局＋投信買外資賣", "n": 5, "groups": "電腦及週邊設備、電子通路、散熱、建材營造、其他"}, {"title": "只有主動佈局", "n": 2, "groups": "通信網路、生技醫療"}, {"title": "只有投信買外資賣", "n": 0, "groups": "無"}]}
+RESULT {"ok": true, "warn": "", "new_day": false, "last_day": "20261218", "days_kept": 110, "changed": ["store/2026-12.csv"], "removed": [], "picks": [{"title": "主動佈局＋投信買外資賣", "n": 5, "groups": "電腦及週邊設備、電子通路、散熱、建材營造、其他"}, {"title": "只有主動佈局", "n": 2, "groups": "通信網路、生技醫療"}, {"title": "只有投信買外資賣", "n": 0, "groups": "無"}]}
