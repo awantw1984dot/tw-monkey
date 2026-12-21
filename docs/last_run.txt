@@ -1,21 +1,12 @@
 範圍：2026-12-14 ～ 2026-12-21，共 6 個平日
 
-[  1/6] 2026-12-21 twse_quote:1095 twse_insti:1086 tpex_insti:772     ⚠ ReadTimeout，30 秒後重試…
-tpex_quote:900 twse_sbl:無資料 tpex_sbl:無資料 
-[  2/6] 2026-12-18 twse_quote:1095 twse_insti:1083     ⚠ HTTP 525，30 秒後重試…
-tpex_insti:764     ⚠ ConnectionError，30 秒後重試…
-tpex_quote:900 twse_sbl:1066 tpex_sbl:823 
-[  3/6] 2026-12-17 twse_quote:1091 twse_insti:1066 tpex_insti:767 tpex_quote:897 twse_sbl:1067     ⚠ ConnectionError，30 秒後重試…
-tpex_sbl:823 
-[  4/6] 2026-12-16 twse_quote:1090 twse_insti:1079     ⚠ ConnectionError，30 秒後重試…
-tpex_insti:772 tpex_quote:898 twse_sbl:1067 tpex_sbl:823 
-[  5/6] 2026-12-15 twse_quote:1090 twse_insti:1053     ⚠ HTTP 525，30 秒後重試…
-    ⚠ ConnectionError，90 秒後重試…
-tpex_insti:758 tpex_quote:898 twse_sbl:1067 tpex_sbl:823 
-[  6/6] 2026-12-14 twse_quote:1090 twse_insti:1062 tpex_insti:766     ⚠ ConnectionError，30 秒後重試…
-tpex_quote:898 twse_sbl:1066     ⚠ ConnectionError，30 秒後重試…
-    ⚠ ConnectionError，90 秒後重試…
-tpex_sbl:823 
+[  1/6] 2026-12-21 twse_quote:1095 twse_insti:1086 tpex_insti:772 tpex_quote:900 twse_sbl:1066 tpex_sbl:823 
+[  2/6] 2026-12-18 twse_quote:1095 twse_insti:1083 tpex_insti:764 tpex_quote:900 twse_sbl:1066 tpex_sbl:823 
+[  3/6] 2026-12-17 twse_quote:1091 twse_insti:1066 tpex_insti:767 tpex_quote:897 twse_sbl:1067 tpex_sbl:823 
+[  4/6] 2026-12-16 twse_quote:1090 twse_insti:1079 tpex_insti:772 tpex_quote:898 twse_sbl:1067 tpex_sbl:823 
+[  5/6] 2026-12-15 twse_quote:1090 twse_insti:1053 tpex_insti:758 tpex_quote:898 twse_sbl:1067 tpex_sbl:823 
+[  6/6] 2026-12-14 twse_quote:1090 twse_insti:1062 tpex_insti:766     ⚠ HTTP 525，30 秒後重試…
+tpex_quote:898 twse_sbl:1066 tpex_sbl:823 
 
 ============================================================
 回補摘要
@@ -25,8 +16,8 @@ tpex_sbl:823
   ✓ twse_insti  6/6
   ✓ tpex_insti  6/6
   ✓ tpex_quote  6/6
-  ⚠ twse_sbl    5/6  缺：20261221
-  ⚠ tpex_sbl    5/6  缺：20261221
+  ✓ twse_sbl    6/6
+  ✓ tpex_sbl    6/6
   產業分類：上市 1093、上櫃 897 檔
 讀取資料…
   110 個交易日、36 個族群，計算中…
@@ -38,20 +29,20 @@ tpex_sbl:823
 光通訊             -48.31   -5.2%    -6    0%(0/10)     26.50  連賣6天
 HVDC              9.54    0.8%     3   22%(2/9)     75.97  買超集中 季底窗口
 散熱               43.63    2.8%    -1   27%(3/11)    -59.44  主動佈局 季底窗口 投信買外資賣
-電腦及週邊設備         476.22   14.7%     4   19%(13/68)   -321.64  買超集中 投信買外資賣
+電腦及週邊設備         484.03   14.9%     4   19%(13/68)   -321.64  買超集中 投信買外資賣
 電子通路            150.65   34.6%     8   24%(5/21)   -137.90  主動佈局 投信買外資賣
 油電燃氣             30.74   23.0%     3  100%(2/2)    -23.93  買超集中 季底窗口 投信買外資賣
-建材營造             23.47   14.5%     8   20%(5/25)    -17.15  主動佈局 季底窗口 投信買外資賣
-通信網路             17.04    0.6%    -1   20%(9/45)    134.12  主動佈局
+建材營造             23.47   14.5%     8   20%(5/25)     14.84  主動佈局 季底窗口
+通信網路             21.85    0.8%     3   20%(9/45)    134.12  主動佈局
 其他電子             12.43    0.7%     2   13%(6/46)    108.85  買超集中 季底窗口
-電機機械              9.76    0.7%     2   18%(4/22)     20.23  買超集中
+生技醫療             10.01    2.6%    12   21%(5/24)     29.43  主動佈局
+電機機械              9.33    0.7%     2   18%(4/22)     20.23  買超集中
 其他                9.31    2.4%     5   25%(5/20)    -12.80  主動佈局 季底窗口 投信買外資賣
-生技醫療              9.12    2.3%    12   21%(5/24)     29.43  主動佈局
 汽車工業              3.84    5.3%     8   15%(2/13)     -1.63  
 
-【主動佈局＋投信買外資賣】4 個：電子通路、散熱、建材營造、其他
+【主動佈局＋投信買外資賣】3 個：電子通路、散熱、其他
 
-【只有主動佈局】2 個：通信網路、生技醫療
+【只有主動佈局】3 個：建材營造、通信網路、生技醫療
 
 【只有投信買外資賣】2 個：電腦及週邊設備、油電燃氣
 
@@ -61,4 +52,4 @@ HVDC              9.54    0.8%     3   22%(2/9)     75.97  買超集中 季底�
 
 用瀏覽器打開報表，或 AirDrop 到手機看。
 
-RESULT {"ok": true, "warn": "", "new_day": true, "last_day": "20261221", "days_kept": 110, "changed": ["store/2026-07.csv", "store/2026-12.csv"], "removed": [], "picks": [{"title": "主動佈局＋投信買外資賣", "n": 4, "groups": "電子通路、散熱、建材營造、其他"}, {"title": "只有主動佈局", "n": 2, "groups": "通信網路、生技醫療"}, {"title": "只有投信買外資賣", "n": 2, "groups": "電腦及週邊設備、油電燃氣"}]}
+RESULT {"ok": true, "warn": "", "new_day": false, "last_day": "20261221", "days_kept": 110, "changed": ["store/2026-12.csv"], "removed": [], "picks": [{"title": "主動佈局＋投信買外資賣", "n": 3, "groups": "電子通路、散熱、其他"}, {"title": "只有主動佈局", "n": 3, "groups": "建材營造、通信網路、生技醫療"}, {"title": "只有投信買外資賣", "n": 2, "groups": "電腦及週邊設備、油電燃氣"}]}
