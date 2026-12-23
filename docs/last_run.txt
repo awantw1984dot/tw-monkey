@@ -1,26 +1,17 @@
 範圍：2026-12-14 ～ 2026-12-23，共 8 個平日
 
-[  1/8] 2026-12-23 twse_quote:1095 twse_insti:1067 tpex_insti:749 tpex_quote:900 twse_sbl:無資料 tpex_sbl:無資料 
-[  2/8] 2026-12-22 twse_quote:1096 twse_insti:1054 tpex_insti:749     ⚠ ConnectionError，30 秒後重試…
-    ⚠ HTTP 525，90 秒後重試…
-
-    ✗ tpex_quote 失敗：ConnectionError
-twse_sbl:1066     ⚠ ReadTimeout，30 秒後重試…
-tpex_sbl:823 
+[  1/8] 2026-12-23 twse_quote:1095 twse_insti:1067 tpex_insti:749 tpex_quote:900 twse_sbl:1066 tpex_sbl:824 
+[  2/8] 2026-12-22 twse_quote:1096 twse_insti:1054 tpex_insti:749 tpex_quote:900 twse_sbl:1066 tpex_sbl:823 
 [  3/8] 2026-12-21 twse_quote:1095 twse_insti:1086 tpex_insti:772 tpex_quote:900 twse_sbl:1066 tpex_sbl:823 
 [  4/8] 2026-12-18 twse_quote:1095 twse_insti:1083 tpex_insti:764 tpex_quote:900 twse_sbl:1066 tpex_sbl:823 
 [  5/8] 2026-12-17 twse_quote:1091 twse_insti:1066 tpex_insti:767 tpex_quote:897 twse_sbl:1067 tpex_sbl:823 
-[  6/8] 2026-12-16 twse_quote:1090 twse_insti:1079 tpex_insti:772 tpex_quote:898 twse_sbl:1067 tpex_sbl:823 
-[  7/8] 2026-12-15 twse_quote:1090 twse_insti:1053 tpex_insti:758 tpex_quote:898 twse_sbl:1067 tpex_sbl:823 
-[  8/8] 2026-12-14 twse_quote:1090 twse_insti:1062     ⚠ ReadTimeout，30 秒後重試…
+[  6/8] 2026-12-16 twse_quote:1090 twse_insti:1079 tpex_insti:772     ⚠ HTTP 525，30 秒後重試…
     ⚠ ConnectionError，90 秒後重試…
-
-    ✗ tpex_insti 失敗：ReadTimeout
-    ⚠ ConnectionError，30 秒後重試…
-    ⚠ ConnectionError，90 秒後重試…
-
-    ✗ tpex_quote 失敗：ConnectionError
-twse_sbl:1066 tpex_sbl:823 
+tpex_quote:898 twse_sbl:1067 tpex_sbl:823 
+[  7/8] 2026-12-15 twse_quote:1090 twse_insti:1053     ⚠ ConnectionError，30 秒後重試…
+tpex_insti:758 tpex_quote:898 twse_sbl:1067 tpex_sbl:823 
+[  8/8] 2026-12-14 twse_quote:1090 twse_insti:1062 tpex_insti:766 tpex_quote:898 twse_sbl:1066     ⚠ HTTP 525，30 秒後重試…
+tpex_sbl:823 
 
 ============================================================
 回補摘要
@@ -28,13 +19,11 @@ twse_sbl:1066 tpex_sbl:823
   交易日：8 天（20261214 ～ 20261223）
   ✓ twse_quote  8/8
   ✓ twse_insti  8/8
-  ⚠ tpex_insti  7/8  缺：20261214
-  ⚠ tpex_quote  6/8  缺：20261214, 20261222
-  ⚠ twse_sbl    7/8  缺：20261223
-  ⚠ tpex_sbl    7/8  缺：20261223
+  ✓ tpex_insti  8/8
+  ✓ tpex_quote  8/8
+  ✓ twse_sbl    8/8
+  ✓ tpex_sbl    8/8
   產業分類：上市 1093、上櫃 897 檔
-
-  有失敗紀錄，可執行：python3 tw_backfill.py --retry
 讀取資料…
   110 個交易日、36 個族群，計算中…
 
@@ -44,17 +33,17 @@ twse_sbl:1066 tpex_sbl:823
 族群             投信5日(億)      強度    連續    擴散      外資5日  標籤
 光通訊             -17.36   -1.6%    -8    0%(0/9)    -60.24  連賣8天
 HVDC             54.05    5.0%     5   22%(2/9)    -12.87  買超集中 季底窗口 投信買外資賣
-散熱               13.13    1.0%    -3   27%(3/11)      3.69  主動佈局 季底窗口 連賣3天
-電腦及週邊設備         732.90   20.5%     6   20%(14/69)   -496.99  主動佈局 投信買外資賣
+散熱               13.02    1.0%    -3   27%(3/11)      3.69  主動佈局 季底窗口 外資疑似回補 連賣3天
+電腦及週邊設備         730.11   20.4%     6   20%(14/69)   -496.99  主動佈局 投信買外資賣
 電子通路            190.34   38.3%    10   24%(5/21)   -162.42  主動佈局 投信買外資賣
-半導體             149.03    0.9%     3   27%(35/129)    219.66  主動佈局
+半導體             144.78    0.9%     3   27%(35/129)    220.14  主動佈局
 油電燃氣             88.98   53.2%     5  100%(2/2)    -76.77  買超集中 季底窗口 投信買外資賣
-其他電子             63.33    3.4%     4   16%(7/45)     29.10  買超集中 季底窗口
-建材營造             28.89   17.0%    10   20%(5/25)     14.27  主動佈局 季底窗口
-電機機械             25.54    1.6%    -1   18%(4/22)      5.37  買超集中
-生技醫療             18.28    3.4%    14   25%(6/24)     49.75  主動佈局 季底窗口
+其他電子             63.33    3.4%     4   16%(7/45)     29.10  買超集中 季底窗口 外資疑似回補
+建材營造             29.11   17.1%    10   20%(5/25)     14.27  主動佈局 季底窗口 外資疑似回補
+生技醫療             25.44    4.8%    14   25%(6/24)     49.75  主動佈局 季底窗口
+電機機械             23.45    1.5%    -1   18%(4/22)      5.37  買超集中 外資疑似回補
 其他                6.65    1.9%     7   20%(4/20)     -7.31  主動佈局 季底窗口 投信買外資賣
-光電                6.54    0.5%     5    7%(4/55)    -15.50  買超集中 投信買外資賣
+光電                5.63    0.5%    -1    7%(4/55)    -15.50  買超集中 投信買外資賣
 
 【主動佈局＋投信買外資賣】3 個：電腦及週邊設備、電子通路、其他
 
@@ -68,4 +57,4 @@ HVDC             54.05    5.0%     5   22%(2/9)    -12.87  買超集中 季底�
 
 用瀏覽器打開報表，或 AirDrop 到手機看。
 
-RESULT {"ok": true, "warn": "", "new_day": true, "last_day": "20261223", "days_kept": 110, "changed": ["store/2026-07.csv", "store/2026-12.csv"], "removed": [], "picks": [{"title": "主動佈局＋投信買外資賣", "n": 3, "groups": "電腦及週邊設備、電子通路、其他"}, {"title": "只有主動佈局", "n": 4, "groups": "半導體、建材營造、生技醫療、散熱"}, {"title": "只有投信買外資賣", "n": 3, "groups": "油電燃氣、HVDC、光電"}]}
+RESULT {"ok": true, "warn": "", "new_day": false, "last_day": "20261223", "days_kept": 110, "changed": ["store/2026-12.csv"], "removed": [], "picks": [{"title": "主動佈局＋投信買外資賣", "n": 3, "groups": "電腦及週邊設備、電子通路、其他"}, {"title": "只有主動佈局", "n": 4, "groups": "半導體、建材營造、生技醫療、散熱"}, {"title": "只有投信買外資賣", "n": 3, "groups": "油電燃氣、HVDC、光電"}]}
