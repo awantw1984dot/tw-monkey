@@ -1,0 +1,49 @@
+{
+ "date": 20261224,
+ "obs_n": 11,
+ "light_n": 15,
+ "cold_days_month": 2,
+ "changes": [],
+ "active": [
+  {
+   "group": "電腦及週邊設備",
+   "state": "擴散",
+   "days": 5
+  },
+  {
+   "group": "工業電腦",
+   "state": "擴散",
+   "days": 2
+  },
+  {
+   "group": "通信網路",
+   "state": "擴散",
+   "days": 3
+  },
+  {
+   "group": "生技醫療",
+   "state": "共振",
+   "days": 2
+  },
+  {
+   "group": "資訊服務",
+   "state": "共振",
+   "days": 6
+  },
+  {
+   "group": "資安軟體",
+   "state": "擴散",
+   "days": 15
+  },
+  {
+   "group": "機器人傳動",
+   "state": "擴散",
+   "days": 3
+  },
+  {
+   "group": "電機機械",
+   "state": "共振",
+   "days": 5
+  }
+ ]
+}

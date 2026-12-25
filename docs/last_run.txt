@@ -1,13 +1,14 @@
 範圍：2026-12-15 ～ 2026-12-24，共 8 個平日
 
-[  1/8] 2026-12-24 twse_quote:1095 twse_insti:1049 tpex_insti:756 tpex_quote:900 twse_sbl:1066 tpex_sbl:824 
+[  1/8] 2026-12-24 twse_quote:1095 twse_insti:1049 tpex_insti:756     ⚠ HTTP 522，30 秒後重試…
+tpex_quote:900 twse_sbl:1066     ⚠ HTTP 525，30 秒後重試…
+tpex_sbl:824 
 [  2/8] 2026-12-23 twse_quote:1095 twse_insti:1067 tpex_insti:749 tpex_quote:900 twse_sbl:1066 tpex_sbl:824 
 [  3/8] 2026-12-22 twse_quote:1096 twse_insti:1054 tpex_insti:749 tpex_quote:900 twse_sbl:1066 tpex_sbl:823 
-[  4/8] 2026-12-21 twse_quote:1095 twse_insti:1086 tpex_insti:772     ⚠ HTTP 525，30 秒後重試…
+[  4/8] 2026-12-21 twse_quote:1095 twse_insti:1086 tpex_insti:772 tpex_quote:900 twse_sbl:1066 tpex_sbl:823 
+[  5/8] 2026-12-18 twse_quote:1095 twse_insti:1083 tpex_insti:764     ⚠ HTTP 525，30 秒後重試…
 tpex_quote:900 twse_sbl:1066 tpex_sbl:823 
-[  5/8] 2026-12-18 twse_quote:1095 twse_insti:1083 tpex_insti:764 tpex_quote:900 twse_sbl:1066 tpex_sbl:823 
-[  6/8] 2026-12-17 twse_quote:1091     ⚠ ReadTimeout，30 秒後重試…
-twse_insti:1066 tpex_insti:767 tpex_quote:897 twse_sbl:1067 tpex_sbl:823 
+[  6/8] 2026-12-17 twse_quote:1091 twse_insti:1066 tpex_insti:767 tpex_quote:897 twse_sbl:1067 tpex_sbl:823 
 [  7/8] 2026-12-16 twse_quote:1090 twse_insti:1079 tpex_insti:772 tpex_quote:898 twse_sbl:1067 tpex_sbl:823 
 [  8/8] 2026-12-15 twse_quote:1090 twse_insti:1053 tpex_insti:758 tpex_quote:898 twse_sbl:1067 tpex_sbl:823 
 
@@ -55,4 +56,6 @@ HVDC             55.70    5.3%     6   22%(2/9)    -15.01  買超集中 季底�
 
 用瀏覽器打開報表，或 AirDrop 到手機看。
 
-RESULT {"ok": true, "warn": "", "new_day": false, "last_day": "20261224", "days_kept": 110, "changed": ["store/2026-12.csv"], "removed": [], "picks": [{"title": "主動佈局＋投信買外資賣", "n": 3, "groups": "電子通路、電機機械、資訊服務"}, {"title": "只有主動佈局", "n": 2, "groups": "生技醫療、半導體"}, {"title": "只有投信買外資賣", "n": 4, "groups": "電腦及週邊設備、油電燃氣、HVDC、其他"}]}
+days 20260717–20261224 (110)  groups 42
+
+RESULT {"ok": true, "warn": "", "new_day": false, "last_day": "20261224", "days_kept": 110, "changed": [], "removed": [], "picks": [{"title": "主動佈局＋投信買外資賣", "n": 3, "groups": "電子通路、電機機械、資訊服務"}, {"title": "只有主動佈局", "n": 2, "groups": "生技醫療、半導體"}, {"title": "只有投信買外資賣", "n": 4, "groups": "電腦及週邊設備、油電燃氣、HVDC、其他"}]}
