@@ -28,7 +28,7 @@ STORE = os.path.join(HERE, "store")
 FETCH = os.path.join(HERE, "fetch")
 WORK = os.path.join(HERE, "work")
 OUT = os.path.join(HERE, "out")
-KEEP = 110                      # 保留最近幾個交易日（報表需要 60 日活躍＋60 日熱度圖）
+KEEP = 260                      # 保留最近幾個交易日（報表需要 60 日活躍＋60 日熱度圖；族群輪動的 240 日新高需要 260）
 FIELDS = ["date", "code", "name", "close", "change", "value", "trust_net",
           "foreign_net", "tact", "issued", "sbl"]
 
@@ -225,6 +225,26 @@ def run():
     with open(os.path.join(OUT, "page.html"), "w", encoding="utf-8") as f:
         f.write(page)
     shutil.copy(rep, os.path.join(OUT, "index.html"))          # 完整網頁（GitHub Pages 用）
+    # 族群輪動（rotation.py）：插進日報「重點族群」之前，另出熱力圖與晚報摘要
+    rr = subprocess.run([sys.executable, "rotation.py"], cwd=HERE, capture_output=True, text=True)
+    print(rr.stdout[-1500:])
+    rdir = os.path.join(HERE, "out", "rotation")
+    sec = os.path.join(rdir, "section.html")
+    if rr.returncode == 0 and os.path.exists(sec):
+        idx = os.path.join(OUT, "index.html")
+        with open(idx, encoding="utf-8") as f:
+            page_html = f.read()
+        with open(sec, encoding="utf-8") as f:
+            block = f.read()
+        if "<h2>重點族群</h2>" in page_html:
+            page_html = page_html.replace("<h2>重點族群</h2>", block + "\n<h2>重點族群</h2>", 1)
+            with open(idx, "w", encoding="utf-8") as f:
+                f.write(page_html)
+        for fn in ("rotation.html", "rotation_summary.json"):
+            if os.path.exists(os.path.join(rdir, fn)):
+                shutil.copy(os.path.join(rdir, fn), os.path.join(OUT, fn))
+    else:
+        print("⚠ 族群輪動失敗（不影響主報表）：" + rr.stderr[-1500:])
     sig = os.path.join(WORK, "report", "signals.json")
     if os.path.exists(sig):
         shutil.copy(sig, os.path.join(OUT, "signals.json"))     # 給買進前評估表
