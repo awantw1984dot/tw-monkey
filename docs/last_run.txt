@@ -1,16 +1,14 @@
 範圍：2026-12-16 ～ 2026-12-25，共 8 個平日
 
 [  1/8] 2026-12-25 twse_quote:無資料 （休市）
-[  2/8] 2026-12-24 twse_quote:1095 twse_insti:1049 tpex_insti:756 tpex_quote:900 twse_sbl:1066 tpex_sbl:824 
+[  2/8] 2026-12-24 twse_quote:1095 twse_insti:1049 tpex_insti:756     ⚠ ReadTimeout，30 秒後重試…
+tpex_quote:900 twse_sbl:1066 tpex_sbl:824 
 [  3/8] 2026-12-23 twse_quote:1095 twse_insti:1067 tpex_insti:749 tpex_quote:900 twse_sbl:1066 tpex_sbl:824 
 [  4/8] 2026-12-22 twse_quote:1096 twse_insti:1054 tpex_insti:749 tpex_quote:900 twse_sbl:1066 tpex_sbl:823 
 [  5/8] 2026-12-21 twse_quote:1095 twse_insti:1086 tpex_insti:772 tpex_quote:900 twse_sbl:1066 tpex_sbl:823 
-[  6/8] 2026-12-18 twse_quote:1095 twse_insti:1083     ⚠ ConnectionError，30 秒後重試…
-tpex_insti:764     ⚠ ConnectionError，30 秒後重試…
-tpex_quote:900 twse_sbl:1066 tpex_sbl:823 
+[  6/8] 2026-12-18 twse_quote:1095 twse_insti:1083 tpex_insti:764 tpex_quote:900 twse_sbl:1066 tpex_sbl:823 
 [  7/8] 2026-12-17 twse_quote:1091 twse_insti:1066 tpex_insti:767 tpex_quote:897 twse_sbl:1067 tpex_sbl:823 
-[  8/8] 2026-12-16 twse_quote:1090 twse_insti:1079 tpex_insti:772     ⚠ ConnectionError，30 秒後重試…
-tpex_quote:898 twse_sbl:1067 tpex_sbl:823 
+[  8/8] 2026-12-16 twse_quote:1090 twse_insti:1079 tpex_insti:772 tpex_quote:898 twse_sbl:1067 tpex_sbl:823 
 
 ============================================================
 回補摘要
