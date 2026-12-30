@@ -1,14 +1,13 @@
 範圍：2026-12-21 ～ 2026-12-30，共 8 個平日
 
-[  1/8] 2026-12-30 twse_quote:1095 twse_insti:1036 tpex_insti:741 tpex_quote:904 twse_sbl:無資料 tpex_sbl:無資料 
+[  1/8] 2026-12-30 twse_quote:1095 twse_insti:1036 tpex_insti:741 tpex_quote:904 twse_sbl:1065 tpex_sbl:824 
 [  2/8] 2026-12-29 twse_quote:1095 twse_insti:1058 tpex_insti:744 tpex_quote:904 twse_sbl:1066 tpex_sbl:824 
-[  3/8] 2026-12-28 twse_quote:1095 twse_insti:1050     ⚠ ConnectionError，30 秒後重試…
-tpex_insti:742 tpex_quote:901 twse_sbl:1066 tpex_sbl:824 
+[  3/8] 2026-12-28 twse_quote:1095 twse_insti:1050 tpex_insti:742 tpex_quote:901 twse_sbl:1066 tpex_sbl:824 
 [  4/8] 2026-12-25 twse_quote:無資料 （休市）
-[  5/8] 2026-12-24 twse_quote:1095 twse_insti:1049 tpex_insti:756 tpex_quote:900 twse_sbl:1066 tpex_sbl:824 
+[  5/8] 2026-12-24 twse_quote:1095 twse_insti:1049 tpex_insti:756     ⚠ ConnectionError，30 秒後重試…
+tpex_quote:900 twse_sbl:1066 tpex_sbl:824 
 [  6/8] 2026-12-23 twse_quote:1095 twse_insti:1067 tpex_insti:749 tpex_quote:900 twse_sbl:1066 tpex_sbl:824 
-[  7/8] 2026-12-22 twse_quote:1096 twse_insti:1054 tpex_insti:749     ⚠ ChunkedEncodingError，30 秒後重試…
-tpex_quote:900 twse_sbl:1066 tpex_sbl:823 
+[  7/8] 2026-12-22 twse_quote:1096 twse_insti:1054 tpex_insti:749 tpex_quote:900 twse_sbl:1066 tpex_sbl:823 
 [  8/8] 2026-12-21 twse_quote:1095 twse_insti:1086 tpex_insti:772 tpex_quote:900 twse_sbl:1066 tpex_sbl:823 
 
 ============================================================
@@ -19,8 +18,8 @@ tpex_quote:900 twse_sbl:1066 tpex_sbl:823
   ✓ twse_insti  7/7
   ✓ tpex_insti  7/7
   ✓ tpex_quote  7/7
-  ⚠ twse_sbl    6/7  缺：20261230
-  ⚠ tpex_sbl    6/7  缺：20261230
+  ✓ twse_sbl    7/7
+  ✓ tpex_sbl    7/7
   產業分類：上市 1093、上櫃 897 檔
 讀取資料…
   113 個交易日、36 個族群，計算中…
@@ -32,8 +31,8 @@ tpex_quote:900 twse_sbl:1066 tpex_sbl:823
 光通訊             -36.18   -3.8%     1   11%(1/9)     17.78  
 HVDC             33.11    3.7%     9   22%(2/9)    -27.50  買超集中 季底窗口 投信買外資賣
 散熱               12.39    1.1%    -1   30%(3/10)     18.45  主動佈局 季底窗口
-電腦及週邊設備         410.40   16.4%    10   32%(18/57)   -174.74  主動佈局 投信買外資賣
-半導體             158.45    1.4%     3   21%(26/123)     14.47  主動佈局
+電腦及週邊設備         409.79   16.4%    10   32%(18/57)   -174.74  主動佈局 投信買外資賣
+半導體             161.20    1.4%     3   21%(26/123)     14.47  主動佈局
 電子通路            128.97   27.5%    -1   33%(5/15)    -73.10  主動佈局 季底窗口 投信買外資賣
 油電燃氣             50.95   43.8%     9  100%(2/2)    -43.71  買超集中 季底窗口 投信買外資賣
 生技醫療             36.59    5.7%    -1   26%(6/23)     -0.98  主動佈局 季底窗口 投信買外資賣
@@ -57,4 +56,4 @@ HVDC             33.11    3.7%     9   22%(2/9)    -27.50  買超集中 季底�
 
 days 20260717–20261230 (113)  groups 44
 
-RESULT {"ok": true, "warn": "", "new_day": true, "last_day": "20261230", "days_kept": 113, "changed": ["store/2026-12.csv"], "removed": [], "picks": [{"title": "主動佈局＋投信買外資賣", "n": 4, "groups": "電腦及週邊設備、電子通路、生技醫療、資訊服務"}, {"title": "只有主動佈局", "n": 3, "groups": "半導體、散熱、其他電子"}, {"title": "只有投信買外資賣", "n": 3, "groups": "油電燃氣、HVDC、建材營造"}]}
+RESULT {"ok": true, "warn": "", "new_day": false, "last_day": "20261230", "days_kept": 113, "changed": ["store/2026-12.csv"], "removed": [], "picks": [{"title": "主動佈局＋投信買外資賣", "n": 4, "groups": "電腦及週邊設備、電子通路、生技醫療、資訊服務"}, {"title": "只有主動佈局", "n": 3, "groups": "半導體、散熱、其他電子"}, {"title": "只有投信買外資賣", "n": 3, "groups": "油電燃氣、HVDC、建材營造"}]}
