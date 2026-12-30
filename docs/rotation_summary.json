@@ -1,58 +1,49 @@
 {
- "date": 20261229,
- "obs_n": 14,
- "light_n": 35,
+ "date": 20261230,
+ "obs_n": 16,
+ "light_n": 19,
  "cold_days_month": 2,
- "changes": [
-  {
-   "type": "警示",
-   "text": "工業電腦過熱：族群內創高比例 61%"
-  },
-  {
-   "type": "交棒",
-   "text": "資安軟體：領頭羊 資拓宏宇→中華資安（小股本 → 大股本）"
-  }
- ],
+ "changes": [],
  "active": [
-  {
-   "group": "電腦及週邊設備",
-   "state": "擴散",
-   "days": 7
-  },
-  {
-   "group": "工業電腦",
-   "state": "過熱",
-   "days": 1
-  },
   {
    "group": "通信網路",
    "state": "擴散",
-   "days": 5
-  },
-  {
-   "group": "電機機械",
-   "state": "共振",
-   "days": 7
+   "days": 6
   },
   {
    "group": "資安軟體",
    "state": "擴散",
-   "days": 17
+   "days": 18
   },
   {
    "group": "資訊服務",
    "state": "共振",
+   "days": 9
+  },
+  {
+   "group": "工業電腦",
+   "state": "過熱",
+   "days": 2
+  },
+  {
+   "group": "電腦及週邊設備",
+   "state": "擴散",
    "days": 8
   },
   {
    "group": "機器人傳動",
    "state": "擴散",
-   "days": 5
+   "days": 6
   },
   {
    "group": "生技醫療",
    "state": "共振",
-   "days": 4
+   "days": 5
+  },
+  {
+   "group": "電機機械",
+   "state": "共振",
+   "days": 8
   }
  ]
 }
