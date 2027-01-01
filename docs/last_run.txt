@@ -1,26 +1,33 @@
-範圍：2026-12-22 ～ 2026-12-31，共 8 個平日
+範圍：2026-12-23 ～ 2027-01-01，共 8 個平日
 
-[  1/8] 2026-12-31 twse_quote:1095 twse_insti:1053     ⚠ HTTP 525，30 秒後重試…
-tpex_insti:758 tpex_quote:904 twse_sbl:1065 tpex_sbl:825 
-[  2/8] 2026-12-30 twse_quote:1095 twse_insti:1036 tpex_insti:741 tpex_quote:904 twse_sbl:1065 tpex_sbl:824 
-[  3/8] 2026-12-29 twse_quote:1095 twse_insti:1058 tpex_insti:744 tpex_quote:904 twse_sbl:1066 tpex_sbl:824 
-[  4/8] 2026-12-28 twse_quote:1095 twse_insti:1050 tpex_insti:742 tpex_quote:901 twse_sbl:1066 tpex_sbl:824 
-[  5/8] 2026-12-25 twse_quote:無資料 （休市）
-[  6/8] 2026-12-24 twse_quote:1095 twse_insti:1049 tpex_insti:756 tpex_quote:900 twse_sbl:1066 tpex_sbl:824 
-[  7/8] 2026-12-23 twse_quote:1095 twse_insti:1067 tpex_insti:749 tpex_quote:900 twse_sbl:1066 tpex_sbl:824 
-[  8/8] 2026-12-22 twse_quote:1096 twse_insti:1054 tpex_insti:749 tpex_quote:900 twse_sbl:1066 tpex_sbl:823 
+[  1/8] 2027-01-01 twse_quote:無資料 （休市）
+[  2/8] 2026-12-31 twse_quote:1095 twse_insti:1053 tpex_insti:758 tpex_quote:904 twse_sbl:1065 tpex_sbl:825 
+[  3/8] 2026-12-30 twse_quote:1095 twse_insti:1036 tpex_insti:741 tpex_quote:904 twse_sbl:1065 tpex_sbl:824 
+[  4/8] 2026-12-29 twse_quote:1095 twse_insti:1058 tpex_insti:744 tpex_quote:904 twse_sbl:1066 tpex_sbl:824 
+[  5/8] 2026-12-28 twse_quote:1095 twse_insti:1050 tpex_insti:742 tpex_quote:901 twse_sbl:1066 tpex_sbl:824 
+[  6/8] 2026-12-25 twse_quote:無資料 （休市）
+[  7/8] 2026-12-24 twse_quote:1095 twse_insti:1049 tpex_insti:756 tpex_quote:900 twse_sbl:1066 tpex_sbl:824 
+[  8/8] 2026-12-23 twse_quote:1095 twse_insti:1067     ⚠ ConnectionError，30 秒後重試…
+    ⚠ ConnectionError，90 秒後重試…
+
+    ✗ tpex_insti 失敗：ReadTimeout
+    ⚠ ConnectionError，30 秒後重試…
+tpex_quote:900 twse_sbl:1066     ⚠ ConnectionError，30 秒後重試…
+tpex_sbl:824 
 
 ============================================================
 回補摘要
 ============================================================
-  交易日：7 天（20261222 ～ 20261231）
-  ✓ twse_quote  7/7
-  ✓ twse_insti  7/7
-  ✓ tpex_insti  7/7
-  ✓ tpex_quote  7/7
-  ✓ twse_sbl    7/7
-  ✓ tpex_sbl    7/7
+  交易日：6 天（20261223 ～ 20261231）
+  ✓ twse_quote  6/6
+  ✓ twse_insti  6/6
+  ⚠ tpex_insti  5/6  缺：20261223
+  ✓ tpex_quote  6/6
+  ✓ twse_sbl    6/6
+  ✓ tpex_sbl    6/6
   產業分類：上市 1093、上櫃 897 檔
+
+  有失敗紀錄，可執行：python3 tw_backfill.py --retry
 讀取資料…
   114 個交易日、36 個族群，計算中…
 
@@ -56,4 +63,4 @@ HVDC             42.80    5.0%    10   22%(2/9)    -54.67  買超集中 季底�
 
 days 20260717–20261231 (114)  groups 44
 
-RESULT {"ok": true, "warn": "", "new_day": true, "last_day": "20261231", "days_kept": 114, "changed": ["store/2026-12.csv"], "removed": [], "picks": [{"title": "主動佈局＋投信買外資賣", "n": 8, "groups": "電腦及週邊設備、半導體、電子通路、其他電子、生技醫療、電機機械、資訊服務、其他"}, {"title": "只有主動佈局", "n": 0, "groups": "無"}, {"title": "只有投信買外資賣", "n": 4, "groups": "HVDC、油電燃氣、散熱、建材營造"}]}
+RESULT {"ok": true, "warn": "", "new_day": false, "last_day": "20261231", "days_kept": 114, "changed": [], "removed": [], "picks": [{"title": "主動佈局＋投信買外資賣", "n": 8, "groups": "電腦及週邊設備、半導體、電子通路、其他電子、生技醫療、電機機械、資訊服務、其他"}, {"title": "只有主動佈局", "n": 0, "groups": "無"}, {"title": "只有投信買外資賣", "n": 4, "groups": "HVDC、油電燃氣、散熱、建材營造"}]}
