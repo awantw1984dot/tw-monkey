@@ -7,13 +7,8 @@
 [  5/8] 2026-12-28 twse_quote:1095 twse_insti:1050 tpex_insti:742 tpex_quote:901 twse_sbl:1066 tpex_sbl:824 
 [  6/8] 2026-12-25 twse_quote:無資料 （休市）
 [  7/8] 2026-12-24 twse_quote:1095 twse_insti:1049 tpex_insti:756 tpex_quote:900 twse_sbl:1066 tpex_sbl:824 
-[  8/8] 2026-12-23 twse_quote:1095 twse_insti:1067     ⚠ ConnectionError，30 秒後重試…
-    ⚠ ConnectionError，90 秒後重試…
-
-    ✗ tpex_insti 失敗：ReadTimeout
-    ⚠ ConnectionError，30 秒後重試…
-tpex_quote:900 twse_sbl:1066     ⚠ ConnectionError，30 秒後重試…
-tpex_sbl:824 
+[  8/8] 2026-12-23 twse_quote:1095 twse_insti:1067 tpex_insti:749     ⚠ ConnectionError，30 秒後重試…
+tpex_quote:900 twse_sbl:1066 tpex_sbl:824 
 
 ============================================================
 回補摘要
@@ -21,13 +16,11 @@ tpex_sbl:824
   交易日：6 天（20261223 ～ 20261231）
   ✓ twse_quote  6/6
   ✓ twse_insti  6/6
-  ⚠ tpex_insti  5/6  缺：20261223
+  ✓ tpex_insti  6/6
   ✓ tpex_quote  6/6
   ✓ twse_sbl    6/6
   ✓ tpex_sbl    6/6
   產業分類：上市 1093、上櫃 897 檔
-
-  有失敗紀錄，可執行：python3 tw_backfill.py --retry
 讀取資料…
   114 個交易日、36 個族群，計算中…
 
